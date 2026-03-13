@@ -70,9 +70,7 @@ const Footer = () => (
         <p className="font-body text-xs text-primary-foreground/50">
           © 2025 Renova Ecopeças. Todos os direitos reservados. CNPJ: 00.000.000/0001-00
         </p>
-        <p className="font-body text-xs text-primary-foreground/50">
-          Uma empresa do grupo <strong className="text-primary-foreground/70">Porto Seguro</strong>
-        </p>
+        <img src="/src/assets/logo-porto.png" alt="Uma empresa Porto Seguro" className="h-5 w-auto opacity-80" />
       </div>
     </div>
   </footer>
