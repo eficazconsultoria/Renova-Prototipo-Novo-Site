@@ -30,10 +30,7 @@ const Header = () => {
       <div className="container py-3 flex items-center gap-4">
         {/* Logo */}
         <Link to="/" className="shrink-0">
-          <div className="flex flex-col items-start">
-            <span className="font-heading text-2xl md:text-3xl font-extrabold text-primary leading-none tracking-tight">RENOVA</span>
-            <span className="font-heading text-[10px] md:text-xs font-semibold text-secondary tracking-widest">ECOPEÇAS</span>
-          </div>
+          <img src="/src/assets/logo-renova.png" alt="Renova Ecopeças" className="h-10 md:h-12 w-auto" />
         </Link>
 
         {/* Search */}
