@@ -10,8 +10,11 @@ const Footer = () => (
           <img src="/src/assets/logo-renova.png" alt="Renova Ecopeças" className="h-10 w-auto" />
         </div>
         <p className="font-body text-sm text-primary-foreground/70 leading-relaxed">
-          Uma empresa do grupo Porto Seguro. Peças usadas automotivas com garantia, procedência e rastreabilidade.
+          Peças usadas automotivas com garantia, procedência e rastreabilidade.
         </p>
+        <div className="mt-4 pt-4 border-t border-primary-foreground/10">
+          <img src="/src/assets/logo-porto.png" alt="Uma empresa Porto Seguro" className="h-6 w-auto" />
+        </div>
       </div>
 
       {/* Links */}
