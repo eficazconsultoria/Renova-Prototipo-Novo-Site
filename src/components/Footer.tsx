@@ -7,8 +7,7 @@ const Footer = () => (
       {/* Brand */}
       <div>
         <div className="mb-4">
-          <span className="font-heading text-2xl font-extrabold text-primary leading-none">RENOVA</span>
-          <span className="font-heading text-xs font-semibold text-primary-foreground/60 tracking-widest block">ECOPEÇAS</span>
+          <img src="/src/assets/logo-renova.png" alt="Renova Ecopeças" className="h-10 w-auto" />
         </div>
         <p className="font-body text-sm text-primary-foreground/70 leading-relaxed">
           Uma empresa do grupo Porto Seguro. Peças usadas automotivas com garantia, procedência e rastreabilidade.
