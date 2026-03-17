@@ -15,6 +15,7 @@ const navLinks = [
 const Header = () => {
   const [searchQuery, setSearchQuery] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [openCategory, setOpenCategory] = useState<string | null>(null);
   const navigate = useNavigate();
 
   const handleSearch = (e: React.FormEvent) => {
@@ -28,12 +29,10 @@ const Header = () => {
     <header className="bg-card shadow-card sticky top-0 z-50">
       {/* Main header */}
       <div className="container py-3 flex items-center gap-4">
-        {/* Logo */}
         <Link to="/" className="shrink-0">
           <img src="/src/assets/logo-renova.png" alt="Renova Ecopeças" className="h-10 md:h-12 w-auto" />
         </Link>
 
-        {/* Search */}
         <form onSubmit={handleSearch} className="flex-1 max-w-2xl mx-auto hidden md:flex">
           <div className="relative w-full">
             <input
@@ -49,7 +48,6 @@ const Header = () => {
           </div>
         </form>
 
-        {/* Nav links desktop */}
         <nav className="hidden lg:flex items-center gap-5">
           {navLinks.map((link) => (
             <Link key={link.label} to={link.href} className="font-body text-sm text-muted-foreground hover:text-primary transition-colors whitespace-nowrap">
@@ -58,7 +56,6 @@ const Header = () => {
           ))}
         </nav>
 
-        {/* Mobile menu button */}
         <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="lg:hidden ml-auto text-foreground">
           {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -80,31 +77,86 @@ const Header = () => {
         </form>
       </div>
 
-      {/* Category bar */}
+      {/* Category bar with dropdowns */}
       <div className="border-t border-border overflow-x-auto scrollbar-hide">
         <div className="container flex items-center gap-0 py-0">
           {categories.map((cat) => (
-            <Link
+            <div
               key={cat.id}
-              to={`/categoria/${cat.slug}`}
-              className="flex items-center gap-1.5 px-3 py-2.5 font-body text-xs text-muted-foreground hover:text-primary hover:bg-muted transition-colors whitespace-nowrap shrink-0"
+              className="relative shrink-0"
+              onMouseEnter={() => setOpenCategory(cat.id)}
+              onMouseLeave={() => setOpenCategory(null)}
             >
-              <CategoryIcon name={cat.icon} size={14} />
-              <span>{cat.name}</span>
-            </Link>
+              <Link
+                to={`/categoria/${cat.slug}`}
+                className={`flex items-center gap-1.5 px-3 py-2.5 font-body text-xs transition-colors whitespace-nowrap ${
+                  openCategory === cat.id
+                    ? "text-primary bg-muted"
+                    : "text-muted-foreground hover:text-primary hover:bg-muted"
+                }`}
+              >
+                <CategoryIcon name={cat.icon} size={14} />
+                <span>{cat.name}</span>
+              </Link>
+
+              {openCategory === cat.id && cat.subcategories && cat.subcategories.length > 0 && (
+                <div className="absolute top-full left-0 z-50 min-w-[220px] bg-card rounded-b-lg shadow-elevated border border-border border-t-2 border-t-primary py-1">
+                  {cat.subcategories.map((sub) => (
+                    <Link
+                      key={sub}
+                      to={`/busca?q=${encodeURIComponent(sub)}`}
+                      className="block px-4 py-2 font-body text-sm text-muted-foreground hover:text-primary hover:bg-muted transition-colors"
+                    >
+                      {sub}
+                    </Link>
+                  ))}
+                </div>
+              )}
+            </div>
           ))}
         </div>
       </div>
 
       {/* Mobile menu */}
       {mobileMenuOpen && (
-        <div className="lg:hidden border-t border-border bg-card animate-slide-in">
+        <div className="lg:hidden border-t border-border bg-card animate-slide-in max-h-[70vh] overflow-y-auto">
           <nav className="container py-4 flex flex-col gap-3">
             {navLinks.map((link) => (
               <Link key={link.label} to={link.href} onClick={() => setMobileMenuOpen(false)} className="font-body text-sm text-foreground hover:text-primary py-1">
                 {link.label}
               </Link>
             ))}
+            <div className="border-t border-border pt-3 mt-1">
+              <p className="font-heading text-xs text-muted-foreground uppercase tracking-wider mb-2">Categorias</p>
+              {categories.map((cat) => (
+                <div key={cat.id}>
+                  <button
+                    onClick={() => setOpenCategory(openCategory === cat.id ? null : cat.id)}
+                    className="w-full flex items-center justify-between py-2 font-body text-sm text-foreground hover:text-primary"
+                  >
+                    <span className="flex items-center gap-2">
+                      <CategoryIcon name={cat.icon} size={14} />
+                      {cat.name}
+                    </span>
+                    <span className={`text-xs transition-transform ${openCategory === cat.id ? "rotate-90" : ""}`}>▶</span>
+                  </button>
+                  {openCategory === cat.id && cat.subcategories && (
+                    <div className="pl-6 pb-2 space-y-1">
+                      {cat.subcategories.map((sub) => (
+                        <Link
+                          key={sub}
+                          to={`/busca?q=${encodeURIComponent(sub)}`}
+                          onClick={() => setMobileMenuOpen(false)}
+                          className="block font-body text-sm text-muted-foreground hover:text-primary py-1"
+                        >
+                          {sub}
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
           </nav>
         </div>
       )}
