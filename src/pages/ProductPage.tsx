@@ -21,8 +21,10 @@ const ProductPage = () => {
   }
 
   const similarProducts = products.filter((p) => product.similarIds.includes(p.id));
-  const mainImg = `https://placehold.co/600x450/f5f5f5/999?text=${encodeURIComponent(product.name.split(" ").slice(0, 3).join("+"))}`;
-  const thumbs = [mainImg, `https://placehold.co/600x450/f0f0f0/888?text=Ângulo+2`, `https://placehold.co/600x450/ebebeb/777?text=Detalhe`];
+  const productImages = product.images?.length > 0 
+    ? product.images 
+    : [`https://placehold.co/600x450/f5f5f5/999?text=${encodeURIComponent(product.name.split(" ").slice(0, 3).join("+"))}`];
+  const thumbs = productImages;
 
   return (
     <div className="container py-4">
