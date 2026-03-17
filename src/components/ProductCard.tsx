@@ -7,7 +7,7 @@ interface Props {
 }
 
 const ProductCard = ({ product }: Props) => {
-  const placeholderImg = `https://placehold.co/400x300/f5f5f5/999?text=${encodeURIComponent(product.name.split(" ").slice(0, 3).join("+"))}`;
+  const mainImage = product.images?.[0] || `https://placehold.co/400x300/f5f5f5/999?text=${encodeURIComponent(product.name.split(" ").slice(0, 3).join("+"))}`;
 
   return (
     <Link
@@ -17,7 +17,7 @@ const ProductCard = ({ product }: Props) => {
       {/* Image */}
       <div className="relative aspect-[4/3] bg-muted overflow-hidden">
         <img
-          src={placeholderImg}
+          src={mainImage}
           alt={product.name}
           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
           loading="lazy"
