@@ -81,9 +81,10 @@ const Home = () => {
               <Link
                 key={m.id}
                 to={`/busca?q=${m.name}`}
-                className="flex items-center justify-center h-16 rounded-lg bg-card shadow-card hover:shadow-card-hover hover:border-primary border border-transparent transition-all font-heading text-sm text-secondary"
+                className="flex flex-col items-center justify-center h-20 gap-1.5 rounded-lg bg-card shadow-card hover:shadow-card-hover hover:border-primary border border-transparent transition-all"
               >
-                {m.name}
+                <img src={m.logo} alt={m.name} className="h-8 w-8 object-contain" />
+                <span className="font-body text-xs text-muted-foreground">{m.name}</span>
               </Link>
             ))}
           </div>
