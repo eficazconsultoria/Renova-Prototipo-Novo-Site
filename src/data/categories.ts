@@ -23,18 +23,18 @@ export const categories: Category[] = [
 ];
 
 export const manufacturers = [
-  { id: "volkswagen", name: "Volkswagen", slug: "volkswagen", logo: "https://logo.clearbit.com/volkswagen.com" },
-  { id: "fiat", name: "Fiat", slug: "fiat", logo: "https://logo.clearbit.com/fiat.com" },
-  { id: "chevrolet", name: "Chevrolet", slug: "chevrolet", logo: "https://logo.clearbit.com/chevrolet.com" },
-  { id: "ford", name: "Ford", slug: "ford", logo: "https://logo.clearbit.com/ford.com" },
-  { id: "hyundai", name: "Hyundai", slug: "hyundai", logo: "https://logo.clearbit.com/hyundai.com" },
-  { id: "toyota", name: "Toyota", slug: "toyota", logo: "https://logo.clearbit.com/toyota.com" },
-  { id: "honda", name: "Honda", slug: "honda", logo: "https://logo.clearbit.com/honda.com" },
-  { id: "renault", name: "Renault", slug: "renault", logo: "https://logo.clearbit.com/renault.com" },
-  { id: "nissan", name: "Nissan", slug: "nissan", logo: "https://logo.clearbit.com/nissan.com" },
-  { id: "jeep", name: "Jeep", slug: "jeep", logo: "https://logo.clearbit.com/jeep.com" },
-  { id: "peugeot", name: "Peugeot", slug: "peugeot", logo: "https://logo.clearbit.com/peugeot.com" },
-  { id: "yamaha", name: "Yamaha", slug: "yamaha", logo: "https://logo.clearbit.com/yamaha.com" },
+  { id: "volkswagen", name: "Volkswagen", slug: "volkswagen", logo: "/logos/volkswagen.png" },
+  { id: "fiat", name: "Fiat", slug: "fiat", logo: "/logos/fiat.png" },
+  { id: "chevrolet", name: "Chevrolet", slug: "chevrolet", logo: "/logos/chevrolet.png" },
+  { id: "ford", name: "Ford", slug: "ford", logo: "/logos/ford.png" },
+  { id: "hyundai", name: "Hyundai", slug: "hyundai", logo: "/logos/hyundai.png" },
+  { id: "toyota", name: "Toyota", slug: "toyota", logo: "/logos/toyota.png" },
+  { id: "honda", name: "Honda", slug: "honda", logo: "/logos/honda.png" },
+  { id: "renault", name: "Renault", slug: "renault", logo: "/logos/renault.png" },
+  { id: "nissan", name: "Nissan", slug: "nissan", logo: "/logos/nissan.png" },
+  { id: "jeep", name: "Jeep", slug: "jeep", logo: "/logos/jeep.png" },
+  { id: "peugeot", name: "Peugeot", slug: "peugeot", logo: "/logos/peugeot.png" },
+  { id: "yamaha", name: "Yamaha", slug: "yamaha", logo: "/logos/yamaha.png" },
 ];
 
 export const banners = [
