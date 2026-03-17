@@ -146,8 +146,8 @@ const Home = () => {
             </p>
             <h2 className="font-heading text-3xl md:text-4xl font-extrabold mb-4 leading-tight">PEÇAS REAPROVEITADAS,<br />PLANETA PRESERVADO</h2>
             <p className="font-body text-sm md:text-base opacity-90 leading-relaxed mb-6">
-              Na Renova Ecopeças, cada peça comercializada representa menos resíduo no meio ambiente. 
-              Atuamos com destinação correta de veículos e sucata, garantindo rastreabilidade e procedência em cada etapa.
+              Na Renova Ecopeças, acreditamos que a reciclagem automotiva é o caminho para um futuro mais sustentável. 
+              Cada veículo reciclado ganha uma nova vida através das suas peças, com garantia de qualidade e rastreabilidade em cada etapa do processo.
             </p>
             <div className="flex gap-6">
               <div className="text-center">

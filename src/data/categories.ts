@@ -23,18 +23,18 @@ export const categories: Category[] = [
 ];
 
 export const manufacturers = [
-  { id: "volkswagen", name: "Volkswagen", slug: "volkswagen" },
-  { id: "fiat", name: "Fiat", slug: "fiat" },
-  { id: "chevrolet", name: "Chevrolet", slug: "chevrolet" },
-  { id: "ford", name: "Ford", slug: "ford" },
-  { id: "hyundai", name: "Hyundai", slug: "hyundai" },
-  { id: "toyota", name: "Toyota", slug: "toyota" },
-  { id: "honda", name: "Honda", slug: "honda" },
-  { id: "renault", name: "Renault", slug: "renault" },
-  { id: "nissan", name: "Nissan", slug: "nissan" },
-  { id: "jeep", name: "Jeep", slug: "jeep" },
-  { id: "peugeot", name: "Peugeot", slug: "peugeot" },
-  { id: "yamaha", name: "Yamaha", slug: "yamaha" },
+  { id: "volkswagen", name: "Volkswagen", slug: "volkswagen", logo: "https://logo.clearbit.com/volkswagen.com" },
+  { id: "fiat", name: "Fiat", slug: "fiat", logo: "https://logo.clearbit.com/fiat.com" },
+  { id: "chevrolet", name: "Chevrolet", slug: "chevrolet", logo: "https://logo.clearbit.com/chevrolet.com" },
+  { id: "ford", name: "Ford", slug: "ford", logo: "https://logo.clearbit.com/ford.com" },
+  { id: "hyundai", name: "Hyundai", slug: "hyundai", logo: "https://logo.clearbit.com/hyundai.com" },
+  { id: "toyota", name: "Toyota", slug: "toyota", logo: "https://logo.clearbit.com/toyota.com" },
+  { id: "honda", name: "Honda", slug: "honda", logo: "https://logo.clearbit.com/honda.com" },
+  { id: "renault", name: "Renault", slug: "renault", logo: "https://logo.clearbit.com/renault.com" },
+  { id: "nissan", name: "Nissan", slug: "nissan", logo: "https://logo.clearbit.com/nissan.com" },
+  { id: "jeep", name: "Jeep", slug: "jeep", logo: "https://logo.clearbit.com/jeep.com" },
+  { id: "peugeot", name: "Peugeot", slug: "peugeot", logo: "https://logo.clearbit.com/peugeot.com" },
+  { id: "yamaha", name: "Yamaha", slug: "yamaha", logo: "https://logo.clearbit.com/yamaha.com" },
 ];
 
 export const banners = [
