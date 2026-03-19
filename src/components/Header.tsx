@@ -81,7 +81,7 @@ const Header = () => {
       </div>
 
       {/* Category bar with dropdowns */}
-      <div className="border-t border-border overflow-x-auto scrollbar-hide">
+      <div className="border-t border-border scrollbar-hide" style={{ overflowX: 'clip', overflowY: 'visible' }}>
         <div className="container flex items-center gap-0 py-0">
           {categories.map((cat) => (
             <div
