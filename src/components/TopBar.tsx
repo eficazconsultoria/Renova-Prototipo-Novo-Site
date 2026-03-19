@@ -4,7 +4,7 @@ const TopBar = () => (
   <div className="bg-[#e6e6e6] text-xs py-1.5">
     <div className="container flex items-center justify-between">
       <img 
-        src="/src/assets/logo-porto.png" 
+        src="/logos/logo-porto.png" 
         alt="Uma empresa Porto Seguro" 
         className="h-5 w-auto" 
       />

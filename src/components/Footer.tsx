@@ -7,13 +7,13 @@ const Footer = () => (
       {/* Brand */}
       <div>
         <div className="mb-4">
-          <img src="/src/assets/logo-renova.png" alt="Renova Ecopeças" className="h-10 w-auto" />
+          <img src="/logos/logo-renova.png" alt="Renova Ecopeças" className="h-10 w-auto" />
         </div>
         <p className="font-body text-sm text-primary-foreground/70 leading-relaxed">
           Peças usadas automotivas com garantia, procedência e rastreabilidade.
         </p>
         <div className="mt-4 pt-4 border-t border-primary-foreground/10">
-          <img src="/src/assets/logo-porto.png" alt="Uma empresa Porto Seguro" className="h-6 w-auto" />
+          <img src="/logos/logo-porto.png" alt="Uma empresa Porto Seguro" className="h-6 w-auto" />
         </div>
       </div>
 
@@ -70,7 +70,7 @@ const Footer = () => (
         <p className="font-body text-xs text-primary-foreground/50">
           © 2025 Renova Ecopeças. Todos os direitos reservados. CNPJ: 00.000.000/0001-00
         </p>
-        <img src="/src/assets/logo-porto.png" alt="Uma empresa Porto Seguro" className="h-5 w-auto opacity-80" />
+        <img src="/logos/logo-porto.png" alt="Uma empresa Porto Seguro" className="h-5 w-auto opacity-80" />
       </div>
     </div>
   </footer>

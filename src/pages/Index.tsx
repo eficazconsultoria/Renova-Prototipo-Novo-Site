@@ -27,7 +27,7 @@ const Home = () => {
         <div className="container relative z-10 text-center">
         <div className="flex items-center justify-center gap-2 mb-2">
           <span className="font-body text-sm md:text-base opacity-80">Uma empresa do grupo</span>
-          <img src="/src/assets/logo-porto.png" alt="Porto Seguro" className="h-5 md:h-6 w-auto opacity-90" />
+          <img src="/logos/logo-porto.png" alt="Porto Seguro" className="h-5 md:h-6 w-auto opacity-90" />
         </div>
         <h1 className="font-heading text-4xl md:text-6xl lg:text-7xl font-extrabold mb-4 leading-none">
             PEÇAS USADAS<br />COM GARANTIA

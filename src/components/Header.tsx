@@ -30,7 +30,7 @@ const Header = () => {
       {/* Main header */}
       <div className="container py-3 flex items-center gap-4">
         <Link to="/" className="shrink-0">
-          <img src="/src/assets/logo-renova.png" alt="Renova Ecopeças" className="h-10 md:h-12 w-auto" />
+          <img src="/logos/logo-renova.png" alt="Renova Ecopeças" className="h-10 md:h-12 w-auto" />
         </Link>
 
         <form onSubmit={handleSearch} className="flex-1 max-w-2xl mx-auto hidden md:flex">
