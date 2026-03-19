@@ -48,13 +48,16 @@ const Header = () => {
           </div>
         </form>
 
-        <nav className="hidden lg:flex items-center gap-5">
-          {navLinks.map((link) => (
-            <Link key={link.label} to={link.href} className="font-body text-sm text-muted-foreground hover:text-primary transition-colors whitespace-nowrap">
-              {link.label}
-            </Link>
-          ))}
-        </nav>
+        <div className="hidden md:flex items-center gap-3">
+          <button className="flex items-center gap-1.5 text-muted-foreground hover:text-primary transition-colors p-2 rounded-lg hover:bg-muted">
+            <User size={20} />
+            <span className="font-body text-xs hidden lg:inline">Entrar</span>
+          </button>
+          <button className="relative flex items-center gap-1.5 text-muted-foreground hover:text-primary transition-colors p-2 rounded-lg hover:bg-muted">
+            <ShoppingCart size={20} />
+            <span className="absolute -top-0.5 -right-0.5 h-4 w-4 rounded-full bg-primary text-primary-foreground text-[10px] font-bold flex items-center justify-center">0</span>
+          </button>
+        </div>
 
         <button onClick={() => setMobileMenuOpen(!mobileMenuOpen)} className="lg:hidden ml-auto text-foreground">
           {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
